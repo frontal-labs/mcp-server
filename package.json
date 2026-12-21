@@ -100,7 +100,7 @@
     "@changesets/cli": "^3.0.3",
     "@commitlint/cli": "^21.2.4",
     "@commitlint/config-conventional": "^21.2.4",
-    "@modelcontextprotocol/client": "~2.4",
+    "@modelcontextprotocol/client": "~2.6",
     "@modelcontextprotocol/conformance": "0.2.0-alpha.12",
     "@types/node": "^22.20.5",
     "@vitest/coverage-v8": "^5.1.0",
