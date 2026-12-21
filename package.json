@@ -84,7 +84,7 @@
     "@frontal-labs/error": "~0.7",
     "@modelcontextprotocol/core": "~2.4",
     "@modelcontextprotocol/ext-tasks": "0.2.3",
-    "@modelcontextprotocol/server": "~2.4",
+    "@modelcontextprotocol/server": "~2.6",
     "@t3-oss/env-core": "^0.13.11",
     "@upstash/ratelimit": "^2.0.8",
     "@upstash/redis": "^1.38.3",
